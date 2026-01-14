@@ -1,0 +1,7 @@
+﻿services:
+  addressgeocoding:
+    image: addressgeocoding
+    build:
+      context: .
+      dockerfile: AddressGeocoding/Dockerfile
+
